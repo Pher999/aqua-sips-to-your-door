@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## App architecture
+- Keep the single-page menu at src/routes/index.tsx and cart/customer data only in React state; the app intentionally has no persistence or sign-in.
+- Keep menu prices, cart calculations, customer validation, and WhatsApp formatting in src/lib/menu.ts so UI and tests share one source of truth.
+- Use semantic CSS tokens and a mobile-first glass design in src/styles.css to keep the menu and order panel visually consistent.
